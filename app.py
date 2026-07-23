@@ -12,7 +12,7 @@ def home():
         <body>
             <h1>🚀 Welcome to My First DevOps Project</h1>
             <h2>Hello Gayu 👋</h2>
-            <p>I am learning DevOps step by step.</p>
+            <p>I am learning DevOps step by step and need to check if ci automation is working correctly or not.</p>
         </body>
     </html>
     """
